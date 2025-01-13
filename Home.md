@@ -1,3 +1,5 @@
+![banner](https://github.com/user-attachments/assets/a6f50095-e915-42cd-8bf9-0c435225a3af)
+
 Welcome to the mindustry-airstrike wiki!
 
 # Description
